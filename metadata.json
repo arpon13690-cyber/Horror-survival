@@ -1,0 +1,6 @@
+{
+  "name": "Sunmeadow Farm",
+  "description": "A cozy 2D tile-based farming game where you till soil, plant and water seeds, harvest golden crops, and grow your homestead.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
